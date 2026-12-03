@@ -1,0 +1,650 @@
+{
+  "info": {
+    "_postman_id": "08e6478b-2032-4de9-b452-2ce1dd61f8de",
+    "name": "AI T&R",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "44743377",
+    "_collection_link": "https://go.postman.co/collection/44743377-08e6478b-2032-4de9-b452-2ce1dd61f8de?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "triage",
+      "item": [
+        {
+          "name": "Create Triage",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{access_token_ai_consumption_with_credits}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "bGllbnRzIiwicXVlcnktdXNlcnMiLCJtYW5hZ2UtZXZlbnRzIiwibWFuYWdlLXJlYWxtIiwidmlldy1ldmVudHMiLCJ2aWV3LXVzZXJzIiwidmlldy1jbGllbnRzIiwibWFuYWdlLWF1dGhvcml6YXRpb24iLCJtYW5hZ2UtZ3JvdXBzIiwibWFuYWdlLWNsaWVudHMiLCJxdWVyeS1ncm91cHMiXX0sImFjY291bnQiOnsicm9sZXMiOlsibWFuYWdlLWFjY291bnQiLCJ2aWV3LWNvbnNlbnQiLCJtYW5hZ2UtYWNjb3VudC1saW5rcyIsIm1hbmFnZS1jb25zZW50Iiwidmlldy1wcm9maWxlIl19fSwic2NvcGUiOiJvcGVuaWQgaWFtLWFwaSBhc3QtYXBpIHByb2ZpbGUgcm9sZXMgZW1haWwiLCJ0ZW5hbnRfaWQiOiJpYW0tZGV2LmRldi5jeGFzdC5uZXQ6Ojc1ZDRmZTM1LTk2NWEtNDUwNi1iMjI2LWUwMTU1ZWM4NGMzNCIsInRlbmFudF9uYW1lIjoiZGV2X3RlbmFudCIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJyb2xlcyI6WyJkZWZhdWx0LXJvbGVzLWRldl90ZW5hbnQiLCJtYW5hZ2UtdXNlcnMiLCJvZmZsaW5lX2FjY2VzcyIsIm1hbmFnZS1rZXlzIiwidW1hX2F1dGhvcml6YXRpb24iLCJtYW5hZ2UtZ3JvdXBzIiwidXNlciIsIm1hbmFnZS1jbGllbnRzIiwiaWFtLWFkbWluIl0sImV1bGEtYWNjZXB0ZWQiOnRydWUsImNiLXVybCI6Imh0dHBzOi8vY2hlY2ttYXJ4LmNvZGViYXNoaW5nLmNvbSIsInByZWZlcnJlZF91c2VybmFtZSI6Im9yZ19hZG1pbiIsImdpdmVuX25hbWUiOiJvcmciLCJhc3QtYmFzZS11cmwiOiJodHRwczovL2FzdC1tYXN0ZXItY29tcG9uZW50cy5kZXYuY3hhc3QubmV0Iiwic2YtaWQiOiIwMDEzejAwMDAyTHpjdkFBQVIiLCJyb2xlc19hc3QiOlsiY3JlYXRlLXByb2plY3QiLCJhbmFseXRpY3Mtc2Nhbi1kYXNoYm9hcmQtdmlldyIsImRlbGV0ZS1hcHBsaWNhdGlvbiIsImFkZC1vcmdhbml6YXRpb25hbC1kb21haW5zIiwidXBkYXRlLWNsb3VkLWNvbm5lY3Rpb25zIiwiZGFzdC1kZWxldGUtc2NhbiIsImNyZWF0ZS13ZWJob29rIiwiZGVsZXRlLWNsb3VkLWNvbm5lY3Rpb25zIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtaGF2aW5nZnVuIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtdHR0IiwiYW5hbHl0aWNzLWV4ZWN1dGl2ZS1vdmVydmlldy12aWV3IiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtYmJhYWIxMjQ1MyIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWN1c3RvbS1zdGF0ZSIsInVwZGF0ZS1zY2FuIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtY2NjIiwidXBkYXRlLXJlc3VsdC1zZXZlcml0eSIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLXN0YXRlLXRlc3QtMSIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWN1c3RvbS1zdGF0ZS01MTMwNjQzNDY0MTM4NTQ4NzEwIiwib3Blbi1mZWF0dXJlLXJlcXVlc3QiLCJ2aWV3LXBvbGljeS1tYW5hZ2VtZW50IiwiYXN0LXJpc2stbWFuYWdlciIsInZpZXctcXVlcmllcyIsIm1hbmFnZS13ZWJob29rIiwidXBkYXRlLXNjaGVkdWxlLXNjYW4iLCJjcmVhdGUtYXBwbGljYXRpb24iLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1iYmIiLCJ1cGRhdGUtcXVlcnkiLCJ1cGRhdGUtcmVzdWx0LW5vdC1leHBsb2l0YWJsZSIsInVwZGF0ZS1wcm9qZWN0Iiwidmlldy1lbmdpbmVzIiwiY3JlYXRlLXF1ZXJ5Iiwidmlldy1jb2RlYmFzaGluZyIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLXNraWxsIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtMTIzIiwiZGFzdC1jcmVhdGUtZW52aXJvbm1lbnQiLCJhZGQtbm90ZXMiLCJhc3NpZ24tdG8tYXBwbGljYXRpb24iLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1zYXJpZi1jcyIsIm9wZW4tc3VwcG9ydC10aWNrZXQiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1hYWEiLCJ2aWV3LWFjY2VzcyIsInVwZGF0ZS1zY20tY29uZmlndXJhdGlvbiIsInNhc3QtbWlncmF0aW9uIiwidmlldy1ydW50aW1lLWNsb3VkIiwidXBkYXRlLXByb2plY3QtcGFyYW1zIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtY3VzdG9tLXN0YXRlLWh5ZHJhIiwiY3JlYXRlLXByZXNldCIsImRlbGV0ZS1pbXBvcnQiLCJkYXN0LWV4dGVybmFsLXNjYW5zIiwiYW5hbHl0aWNzLWFpLXJpc2thc3Nlc3NtZW50LXJlbWVkaWF0aW9uLXZpZXciLCJkZWxldGUtbGlua3MiLCJtYW5hZ2UtcHJvamVjdCIsInZpZXctc2NtLWNvbmZpZ3VyYXRpb24iLCJ2aWV3LXNjYW5zIiwiY3JlYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1tYXJjb2N1c3RvbXN0YXRlIiwiYW5hbHl0aWNzLWVuZ2luZWVyaW5nLWRhc2hib2FyZC12aWV3IiwiYXN0LXNjYW5uZXIiLCJzdGFydC1kYXRhLXJldGVudGlvbiIsImRlbGV0ZS1vcmdhbml6YXRpb25hbC1kb21haW5zIiwidmlldy1yaXNrLW1hbmFnZW1lbnQtZGFzaGJvYXJkIiwidmlldy1wcm9qZWN0LXBhcmFtcyIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWdyYW5kZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZSIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWN1c3RvbS1zdGF0ZTIiLCJkZWxldGUtcG9vbCIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWRhbmllbCIsImNyZWF0ZS1zY2hlZHVsZS1zY2FuIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtYmJhYWIxMjMiLCJ1cGRhdGUtc2NhLWxpY2Vuc2Utc3RhdGUiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1leWFsLXN0YXRlLTEiLCJkYXN0LWNhbmNlbC1zY2FuIiwiZGVsZXRlLXJ1bnRpbWUtY2xvdWQiLCJjcmVhdGUtZmVlZGJhY2thcHAiLCJ2aWV3LXJlc3VsdHMiLCJkZWxldGUtZmVlZGJhY2thcHAiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1jdXN0b20tc3RhdGUtMjI4NjA3MTMxMDIxOTMxNTYyOCIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWptLXN0YXRlIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtY3VzdG9tLXN0YXRlLTI5NjUzNTMxNDczMDA4OTU3NiIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWRhbmllbDIiLCJ1cGRhdGUtcG9saWN5LW1hbmFnZW1lbnQiLCJvdmVycmlkZS1wb2xpY3ktbWFuYWdlbWVudCIsInZpZXctcmlzay1tYW5hZ2VtZW50LXRhYiIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWJiYWFiMTIiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1tYXJjb2N1c3RvbSIsImRhc3QtdXBkYXRlLXJlc3VsdHMiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1iYmFhYjEyNDU2NzgzIiwiZGVsZXRlLXNjbS1jb25maWd1cmF0aW9uIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtY3VzdG9tLXN0YXRlLTg2OTIyNzI5NjYyMjY5MDg5NTMiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS10ZXN0aW5nNCIsImFuYWx5dGljcy12dWxuZXJhYmlsaXR5LWRhc2hib2FyZC12aWV3IiwidXBkYXRlLXNjYS1saWNlbnNlLXByb3BlcnRpZXMiLCJ2aWV3LWFwcGxpY2F0aW9ucyIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWFhIiwidXBkYXRlLXBhY2thZ2Utc3RhdGUtc25vb3plIiwidXBkYXRlLXJlc3VsdC1zdGF0ZS1wcm9wb3NlLW5vdC1leHBsb2l0YWJsZSIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWN1c3RvbS1zdGF0ZS0yNzE4MDg5NTQzNDEyOTQwMjQiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1iYmFhYjEyNDU2MyIsImRhc3QtdXBkYXRlLXJlc3VsdC1zdGF0ZS1wcm9wb3NlLW5vdC1leHBsb2l0YWJsZSIsImRhc3QtZGVsZXRlLWVudmlyb25tZW50IiwiZGFzdC1oaWdoLWxldmVsLXVwZGF0ZS1yZXN1bHQtc3RhdGVzIiwidmlldy1jb250cmlidXRvcnMiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1zeXN0ZW0tdGVzdHMiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1jdXN0b20tc3RhdGUtODg0MTEyMzgwMjA4NzY0MjU3NSIsImFzdC1hZG1pbiIsInNlbmQtcmVwb3J0LWVtYWlsIiwibWFuYWdlLWFwcGxpY2F0aW9uIiwidXBkYXRlLXdlYmhvb2siLCJkZWxldGUtd2ViaG9vayIsImRhc3QtYWRtaW4iLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS14ZGQiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1xdWVyZ3JvdXAxIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1zb2ZpYWNzIiwiZGVsZXRlLXByb2plY3QiLCJ1cGRhdGUtbGlua3MiLCJtYW5hZ2Utb3JnYW5pemF0aW9uYWwtZG9tYWlucyIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWN1c3RvbTEiLCJkYXN0LXVwZGF0ZS1yZXN1bHQtc3RhdGUtbm90LWV4cGxvaXRhYmxlIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtYmJhYWIiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS1jdXN0b20zIiwidmlldy1saW5rcyIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWtpY3MtY3VzdG9tLXN0YXRlIiwibWFuYWdlLXJlcG9ydHMiLCJBZG1pbiBUZXN0IFY5OSIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWN1c3RvbS1zdGF0ZS00MjY5NTgzNDg4MTI1MTM4NzI1IiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtZGlvZ28tMzE5IiwidXBkYXRlLXJ1bnRpbWUtY2xvdWQiLCJ1cGRhdGUtcmVzdWx0LWN1c3RvbS1zdGF0ZS10ZXN0ZXN0ZXN0ZXN0ZXN0ZXN0IiwiZGFzdC11cGRhdGUtc2NhbiIsImRlbGV0ZS1zY2FuIiwiaW1wb3J0LWZpbmRpbmdzLWV4dGVybmFsLXBsYXRmb3JtcyIsInZpZXctcHJlc2V0IiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtYmJhYWIxMjQzIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtYmJhYWIxMjQ1NjczIiwiYWJvcnQtZGF0YS1yZXRlbnRpb24iLCJ2aWV3LXdlYmhvb2tzIiwiZGFzdC1hZGQtbm90ZXMiLCJjcmVhdGUtc2NtLWNvbmZpZ3VyYXRpb24iLCJ2aWV3LXBvb2xzIiwidXBkYXRlLWFwcGxpY2F0aW9uIiwiZGFzdC11cGRhdGUtcmVzdWx0LXNldmVyaXR5Iiwidmlldy1mZWVkYmFja2FwcCIsImNyZWF0ZS1wb2xpY3ktbWFuYWdlbWVudCIsInZpZXctY25hcyIsIm1hbmFnZS1saW5rcyIsInZpZXctdGVuYW50LXBhcmFtcyIsImNyZWF0ZS1zY2FuIiwidmlldy1wcm9qZWN0cyIsImRlbGV0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlIiwidmlldy1zY2hlZHVsZS1zY2FucyIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWN1c3RvbS1zdGF0ZS00MzE4MzE0MTQwOTcwODQ1MTIyIiwidmlldy1hdWRpdC10cmFpbCIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWN1c3RvbS1zdGF0ZS0xMDcyMjA1NTY4NTMzMTk4NTc0Iiwidmlldy1yaXNrLW1hbmFnZW1lbnQiLCJ2aWV3LWNsb3VkLWNvbm5lY3Rpb25zIiwiY3JlYXRlLWxpbmtzIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtYmJhYWIxIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtbWlydGlsb3MiLCJhZGQtcGFja2FnZSIsImRlbGV0ZS1xdWVyeSIsInVwZGF0ZS1mZWVkYmFja2FwcCIsIm1hbmFnZS1hZHZhbmNlZC10cmlhZ2Utc2V0dGluZyIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWRzZmQiLCJtYW5hZ2UtY2xvdWQtY29ubmVjdGlvbnMiLCJjcmVhdGUtcG9vbCIsImNyZWF0ZS1jbG91ZC1jb25uZWN0aW9ucyIsInVwZGF0ZS10ZW5hbnQtcGFyYW1zIiwiZXhwb3J0LXNpbWlsYXItYWR2YW5jZWQtdHJpYWdlIiwiZG93bmxvYWQtc291cmNlLWNvZGUiLCJkYXN0LXZpZXctZW52aXJvbm1lbnRzIiwiYW5hbHl0aWNzLWRldmVsb3Blci1hc3Npc3QtdmlldyIsInVwZGF0ZS1wYWNrYWdlLXN0YXRlLW11dGUiLCJ1cGRhdGUtcG9vbCIsImFjY2Vzcy1pYW0iLCJhc3NpZ24tcmVzb3VyY2UtYWxsLWdyb3VwcyIsImRlbGV0ZS1zY2hlZHVsZS1zY2FuIiwidmlldy1kYXRhLXJldGVudGlvbiIsInVwZGF0ZS1yaXNrLW1hbmFnZW1lbnQiLCJjcmVhdGUtcnVudGltZS1jbG91ZCIsInVwZGF0ZS1yZXN1bHQiLCJ1cGRhdGUtcmVzdWx0LXN0YXRlcyIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLTEyM2N1c3RvbXN0YXRlIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtZnVuY2lvbmEtcG9yLWZhdm9yIiwidXBkYXRlLXByZXNldCIsImRhc3QtY3JlYXRlLXNjYW4iLCJkZWxldGUtcG9saWN5LW1hbmFnZW1lbnQiLCJtYW5hZ2UtY25hcyIsInVwZGF0ZS1hY2Nlc3MiLCJhc3Qtdmlld2VyIiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtc2RqYiIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWVlZSIsIm1hbmFnZS1mZWVkYmFja2FwcCIsIm1hbmFnZS1kYXRhLXJldGVudGlvbiIsImRhc3QtdXBkYXRlLXJlc3VsdC1zdGF0ZXMiLCJkZWxldGUtcHJlc2V0IiwidXBkYXRlLWxvY2tlZC1zY2FucyIsInZpZXctbGljZW5zZSIsIm1hbmFnZS12dWxuZXJhYmlsaXR5LWFzc2lnbmVlcyIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLWN1c3RvbS1zdGF0ZS03MDY1OTgzODA1NDI4MzI3MzUzIiwib3JkZXItc2VydmljZXMiLCJhbmFseXRpY3MtcmVwb3J0cy1hZG1pbiIsImRhc3QtdXBkYXRlLWVudmlyb25tZW50IiwidXBkYXRlLXJlc3VsdC1jdXN0b20tc3RhdGUtZmFmZW5zZSIsInVwZGF0ZS1yZXN1bHQtY3VzdG9tLXN0YXRlLW1vcmFuZ29zIiwibWFuYWdlLWFjY2VzcyJdLCJuYW1lIjoib3JnIGFkbWluIiwidGVuYW50LXR5cGUiOiJJbnRlcm5hbCIsImFzdC1saWNlbnNlIjp7IklEIjoxNTgxNCwiVGVuYW50SUQiOiI3NWQ0ZmUzNS05NjVhLTQ1MDYtYjIyNi1lMDE1NWVjODRjMzQiLCJJc0FjdGl2ZSI6dHJ1ZSwiUGFja2FnZUlEIjoyMTksIkxpY2Vuc2VEYXRhIjp7ImFjdGl2YXRpb25EYXRlIjoxNjI2MDAxMDMxMjI4LCJhbGxvd2VkRW5naW5lcyI6WyJLSUNTIiwiQ29kZWJhc2hpbmciLCJTQVNUIiwiQVBJIFNlY3VyaXR5IiwiU0NBIiwiQXBwbGljYXRpb24gUmlzayBNYW5hZ2VtZW50IiwiQ29udGFpbmVycyIsIkRBU1QiLCJSZXBvc2l0b3J5IEhlYWx0aCIsIkNsb3VkIEluc2lnaHRzIiwiTWFsaWNpb3VzIFBhY2thZ2VzIiwiU2VjcmV0IERldGVjdGlvbiIsIkNoZWNrbWFyeCBPbmUgQXNzaXN0IiwiQUlTQyIsIkVudGVycHJpc2UgU2VjcmV0cyIsIlNDUyIsIkFJIFByb3RlY3Rpb24iXSwiYXBpU2VjdXJpdHlFbmFibGVkIjp0cnVlLCJjb2RlQmFzaGluZ0VuYWJsZWQiOnRydWUsImNvZGVCYXNoaW5nVXJsIjoiaHR0cHM6Ly9jaGVja21hcnguY29kZWJhc2hpbmcuY29tIiwiY29kZUJhc2hpbmdVc2Vyc0NvdW50IjoxLCJjdXN0b21NYXhDb25jdXJyZW50U2NhbnNFbmFibGVkIjp0cnVlLCJkYVNlYXRzIjoxMCwiZGFzdEVuYWJsZWQiOnRydWUsImV4cGlyYXRpb25EYXRlIjoxOTE3MDgyNjIwMDAwLCJmZWF0dXJlcyI6WyJTU08iXSwibGFzdENvbW1lbnRMaW1pdCI6OTAsIm1heENvbmN1cnJlbnRTY2FucyI6MjAsIm1heFF1ZXVlZFNjYW5zIjoxMDAwLCJyYXRlTGltaXQiOmZhbHNlLCJyYXRlTGltaXRDbGFzcyI6IlNtYWxsIiwicmV0ZW50aW9uUGVyaW9kIjozNjUsInNjc0VuYWJsZWQiOnRydWUsInNlcnZpY2VUeXBlIjoiU3RhbmRhcmQiLCJzZXJ2aWNlcyI6WyIwIEFwcHNlYyBIZWxwZGVzayBBc3Npc3RhbmNlIiwiMCBPcHRpbWl6YXRpb24gU2VydmljZSBPcmRlciJdLCJ1bmxpbWl0ZWRQcm9qZWN0cyI6dHJ1ZSwidXNlcnNDb3VudCI6NTB9LCJQYWNrYWdlTmFtZSI6IkN4T25lIFByb2Zlc3Npb25hbCBORyJ9LCJzZXJ2aWNlX3VzZXJzX2VuYWJsZWQiOnRydWUsImZhbWlseV9uYW1lIjoiYWRtaW4iLCJ0ZW5hbnQiOiJkZXZfdGVuYW50IiwiZW1haWwiOiJhbGV4ckBjaGVja21hcnguY29tIn0.fImPb1TUzVfn7gcq9D18O6hBb2RWcz1guOeqW7bwjLFf8MRnwRu2OQvdgXLIdPG4N-dNBZDH_eJ0lOVtWcNfl-Ed6dG9opH41ZTM6snlYW6QQPzAVufkIYGYS8UFi-aEBoMt4yj0fNlo-edu2oZYeakvRYlUQ8HpTdNxwc37MQWqyQMB805XX2s2PvRfu6dQLXlONF3C6Zmdb51xVa0IuINKpxBMV60eZHhz_cBi1vV4wXJVDL__1--SX-Y9PEb5yj7l0Yn8jiTHAdxH8fToWcZkH2dEGbDIdAzGsAzlkUFRTlHfSrhjcDZpgmWEgTP1xWAdbcG5ktJSem_PxEarMA",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"scanID\": \"8ffd128f-8e73-4c36-bfcf-585cd4eb40df\",\n  \"buckets\": [\n    {\n      \"scannerType\": \"sast\",\n      \"resultIDs\": [\"pO27DpbkdgtBMGisouxk+9QnU40=\"]\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "headerFamily": "json",
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://ast-master-components.dev.cxast.net/api/ai-triage/triage",
+              "protocol": "https",
+              "host": [
+                "ast-master-components",
+                "dev",
+                "cxast",
+                "net"
+              ],
+              "path": [
+                "api",
+                "ai-triage",
+                "triage"
+              ]
+            },
+            "description": "Create a new triage request and publish a work event to RabbitMQ.\n\nThis endpoint is idempotent - duplicate requests return 202 without\npublishing additional messages to RabbitMQ."
+          },
+          "response": []
+        },
+        {
+          "name": "Get Triage",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{access_token_jugger_tenant_risk_hub_am_ph1}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "https://ast-master-components.dev.cxast.net/api/ai-triage/triage/:project_id/:group_id",
+              "protocol": "https",
+              "host": [
+                "ast-master-components",
+                "dev",
+                "cxast",
+                "net"
+              ],
+              "path": [
+                "api",
+                "ai-triage",
+                "triage",
+                ":project_id",
+                ":group_id"
+              ],
+              "query": [
+                {
+                  "key": null,
+                  "value": null,
+                  "disabled": true
+                },
+                {
+                  "key": "include_reasoning_trace",
+                  "value": "true",
+                  "disabled": true
+                }
+              ],
+              "variable": [
+                {
+                  "key": "project_id",
+                  "value": "4fefa4db-4bdd-479d-87ed-10e06a1dd70d"
+                },
+                {
+                  "key": "group_id",
+                  "value": "1966296460"
+                }
+              ]
+            },
+            "description": "Retrieve triage results for a specific scan from S3."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "remediation",
+      "item": [
+        {
+          "name": "remediation-details",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{access_token_rel_ai_cons_with_credist}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://rel-candidate.perf.cxast.net/api/remediation/remediation-details/:scan_id/:result_id",
+              "protocol": "https",
+              "host": [
+                "rel-candidate",
+                "perf",
+                "cxast",
+                "net"
+              ],
+              "path": [
+                "api",
+                "remediation",
+                "remediation-details",
+                ":scan_id",
+                ":result_id"
+              ],
+              "variable": [
+                {
+                  "key": "scan_id",
+                  "value": "f8c7d494-5e71-4cca-9716-213c2947a4a3"
+                },
+                {
+                  "key": "result_id",
+                  "value": "bq+CI17RH0iI4s2gGPOye2JxmzA="
+                }
+              ]
+            },
+            "description": "This is a GET request and it is used to \"get\" data from an endpoint. There is no request body for a GET request, but you can use query parameters to help specify the resource you want data on (e.g., in this request, we have `id=1`).\n\nA successful GET response will have a `200 OK` status, and should include some kind of response body - for example, HTML web content or JSON data."
+          },
+          "response": []
+        },
+        {
+          "name": "remediate",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Successful PUT request\", function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 201, 204]);",
+                  "});",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{access_token_dev_tenant}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"scanID\": \"7cd8dfc9-d24a-4ee5-9f9b-6831f50ef098\",\n  \"buckets\": [\n    {\n      \"scannerType\": \"sast\",\n      \"resultIDs\": [\"wSzmskLKMI/BfSd3R4COW/33u+o=\"]\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://ast-master-components.dev.cxast.net/api/remediation/remediate",
+              "protocol": "https",
+              "host": [
+                "ast-master-components",
+                "dev",
+                "cxast",
+                "net"
+              ],
+              "path": [
+                "api",
+                "remediation",
+                "remediate"
+              ]
+            },
+            "description": "This is a PUT request and it is used to overwrite an existing piece of data. For instance, after you create an entity with a POST request, you may want to modify that later. You can do that using a PUT request. You typically identify the entity being updated by including an identifier in the URL (eg. `id=1`).\n\nA successful PUT request typically returns a `200 OK`, `201 Created`, or `204 No Content` response code."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Auto T&R",
+      "item": [
+        {
+          "name": "GET General Tenant Config",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{access_token_dev_tenant}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://ast-master-components.dev.cxast.net/api/configuration/tenant",
+              "protocol": "https",
+              "host": [
+                "ast-master-components",
+                "dev",
+                "cxast",
+                "net"
+              ],
+              "path": [
+                "api",
+                "configuration",
+                "tenant"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Auto Config tenant",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{access_token_dev_tenant}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Accept-Language",
+                "value": "en-US,en;q=0.9"
+              },
+              {
+                "key": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "key": "Origin",
+                "value": "https://ast-master-components.dev.cxast.net"
+              },
+              {
+                "key": "Referer",
+                "value": "https://ast-master-components.dev.cxast.net/account-settings/settings"
+              },
+              {
+                "key": "Sec-Fetch-Dest",
+                "value": "empty"
+              },
+              {
+                "key": "Sec-Fetch-Mode",
+                "value": "cors"
+              },
+              {
+                "key": "Sec-Fetch-Site",
+                "value": "same-origin"
+              },
+              {
+                "key": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://ast-master-components.dev.cxast.net/api/ai-agents-coordinator/configuration",
+              "protocol": "https",
+              "host": [
+                "ast-master-components",
+                "dev",
+                "cxast",
+                "net"
+              ],
+              "path": [
+                "api",
+                "ai-agents-coordinator",
+                "configuration"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT Auto Config tenant",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{access_token_dev_tenant}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Accept-Language",
+                "value": "en-US,en;q=0.9"
+              },
+              {
+                "key": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "key": "Origin",
+                "value": "https://ast-master-components.dev.cxast.net"
+              },
+              {
+                "key": "Referer",
+                "value": "https://ast-master-components.dev.cxast.net/account-settings/settings"
+              },
+              {
+                "key": "Sec-Fetch-Dest",
+                "value": "empty"
+              },
+              {
+                "key": "Sec-Fetch-Mode",
+                "value": "cors"
+              },
+              {
+                "key": "Sec-Fetch-Site",
+                "value": "same-origin"
+              },
+              {
+                "key": "User-Agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not=A?Brand\";v=\"99\", \"Google Chrome\";v=\"151\", \"Chromium\";v=\"151\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"Windows\""
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"configurations\":[{\"feature\":\"auto_triage\",\"enabled\":true,\"allowOverride\":{\"projects\":true,\"branches\":true,\"scannerTypes\":true,\"severityLevels\":false,\"riskStatuses\":false},\"config\":{\"projects\":[\"01233320-bebe-426c-8424-6c12e0e7b3de\",\"19ce3036-87d9-45d9-8563-9ee9b94c460c\",\"3264cb90-115d-4afd-abc0-b2e2d09a93ea\",\"3bfc0c36-ffd3-4805-8d0c-6125b37aea51\",\"44b6166e-9f2c-405e-bf09-d53e8185a0d3\",\"45a26a07-c379-431c-885c-b1353ea00e2a\",\"5ad57490-0cf8-44b1-a3a5-e8a22bbcac70\",\"6c5a4da5-cdc9-4134-ac88-afca117c0f67\",\"85961433-c805-4979-969d-b3f25b1fa4ba\",\"926ca15a-d87a-4c01-92ed-ef9a816f7ad2\",\"961df711-fc2d-4d14-b7e6-2c078a05c4a4\",\"9bae7893-a7ba-4e16-aa03-31d750704027\",\"a5b07963-10ba-43a0-84fb-ba0961e87167\",\"b03c23e4-2909-4116-9545-6d0faf2948ff\",\"b2b80015-0c6e-4786-a381-f0fbb575daea\",\"bdf1f1ca-69c8-4725-8382-39525b6a11fa\",\"bfcf4b7e-3a30-4b64-89ab-b72fd3b2f86b\",\"c49adb61-2c85-44b1-9307-5161da9670f5\",\"da7b69bb-1a31-4485-9b3f-bb8a569cae30\",\"dba98b9c-fa1e-4606-b597-5414bc43eb14\"],\"branches\":[\"main\",\"*asdas\",\"asdasd*\",\"asdas*\",\"aadsdasd*\",\".unknown\",\"dev\"],\"scannerTypes\":[\"SAST\",\"SCA\"],\"severityLevels\":[\"CRITICAL\",\"LOW\",\"MEDIUM\"],\"riskStatuses\":[\"NEW\",\"RECURRENT\"]}},{\"feature\":\"auto_remediation\",\"enabled\":true,\"allowOverride\":{\"projects\":true,\"branches\":true,\"scannerTypes\":true,\"severityLevels\":true,\"riskStatuses\":true,\"riskStates\":false},\"config\":{\"projects\":[\"5ad57490-0cf8-44b1-a3a5-e8a22bbcac70\",\"6c5a4da5-cdc9-4134-ac88-afca117c0f67\",\"b2f2ced3-a8ce-4b4c-9156-d934a917576f\",\"cd64464a-6b67-47b9-be4c-567eb414e5b1\"],\"branches\":[\"main\"],\"scannerTypes\":[\"SAST\"],\"severityLevels\":[\"CRITICAL\",\"HIGH\"],\"riskStatuses\":[\"NEW\"],\"riskStates\":[\"CONFIRMED\"]}}]}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://ast-master-components.dev.cxast.net/api/ai-agents-coordinator/configuration",
+              "protocol": "https",
+              "host": [
+                "ast-master-components",
+                "dev",
+                "cxast",
+                "net"
+              ],
+              "path": [
+                "api",
+                "ai-agents-coordinator",
+                "configuration"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Auto Config proj",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Accept-Language",
+                "value": "en-US,en;q=0.9"
+              },
+              {
+                "key": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "key": "Referer",
+                "value": "https://ast-master-components.dev.cxast.net/projects/9f06e5e8-99f6-4df6-ba30-d47f5b277dd9/settings?branch=.unknown"
+              },
+              {
+                "key": "Sec-Fetch-Dest",
+                "value": "empty"
+              },
+              {
+                "key": "Sec-Fetch-Mode",
+                "value": "cors"
+              },
+              {
+                "key": "Sec-Fetch-Site",
+                "value": "same-origin"
+              },
+              {
+                "key": "User-Agent",
+                "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"macOS\""
+              }
+            ],
+            "url": {
+              "raw": "https://ast-master-components.dev.cxast.net/api/ai-agents-coordinator/projects/9f06e5e8-99f6-4df6-ba30-d47f5b277dd9/configuration",
+              "protocol": "https",
+              "host": [
+                "ast-master-components",
+                "dev",
+                "cxast",
+                "net"
+              ],
+              "path": [
+                "api",
+                "ai-agents-coordinator",
+                "projects",
+                "9f06e5e8-99f6-4df6-ba30-d47f5b277dd9",
+                "configuration"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT Auto Config proj",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Accept-Language",
+                "value": "en-US,en;q=0.9"
+              },
+              {
+                "key": "Connection",
+                "value": "keep-alive"
+              },
+              {
+                "key": "Origin",
+                "value": "https://ast-master-components.dev.cxast.net"
+              },
+              {
+                "key": "Referer",
+                "value": "https://ast-master-components.dev.cxast.net/projects/9f06e5e8-99f6-4df6-ba30-d47f5b277dd9/settings?branch=.unknown"
+              },
+              {
+                "key": "Sec-Fetch-Dest",
+                "value": "empty"
+              },
+              {
+                "key": "Sec-Fetch-Mode",
+                "value": "cors"
+              },
+              {
+                "key": "Sec-Fetch-Site",
+                "value": "same-origin"
+              },
+              {
+                "key": "User-Agent",
+                "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+              },
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "sec-ch-ua",
+                "value": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\""
+              },
+              {
+                "key": "sec-ch-ua-mobile",
+                "value": "?0"
+              },
+              {
+                "key": "sec-ch-ua-platform",
+                "value": "\"macOS\""
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"configurations\": [\r\n    {\r\n      \"feature\": \"auto_triage\",\r\n      \"enabled\": true,\r\n      \"config\": {\r\n        \"branches\": [\".unknown\", \"*\"],\r\n        \"scannerTypes\": [\"SAST\", \"SCA\"],\r\n        \"severityLevels\": [\"CRITICAL\", \"HIGH\"],\r\n        \"riskStatuses\": [\"NEW\"]\r\n      }\r\n    },\r\n    {\r\n      \"feature\": \"auto_remediation\",\r\n      \"enabled\": false,\r\n      \"config\": {\r\n        \"branches\": [\".unknown\"],\r\n        \"scannerTypes\": [\"SAST\", \"SCA\"],\r\n        \"severityLevels\": [\"CRITICAL\", \"HIGH\"],\r\n        \"riskStatuses\": [\"NEW\"],\r\n        \"riskStates\": [\"CONFIRMED\"]\r\n      }\r\n    }\r\n  ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://ast-master-components.dev.cxast.net/api/ai-agents-coordinator/projects/9f06e5e8-99f6-4df6-ba30-d47f5b277dd9/configuration",
+              "protocol": "https",
+              "host": [
+                "ast-master-components",
+                "dev",
+                "cxast",
+                "net"
+              ],
+              "path": [
+                "api",
+                "ai-agents-coordinator",
+                "projects",
+                "9f06e5e8-99f6-4df6-ba30-d47f5b277dd9",
+                "configuration"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
